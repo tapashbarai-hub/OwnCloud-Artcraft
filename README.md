@@ -30,6 +30,10 @@ Once ready, open over **HTTPS** from **any IP or hostname** on port **8085**:
 - **URL:** `https://<your-server-ip>:8085` (or `https://localhost:8085`)
 - **Login ID:** `Admin`
 - **Password:** `Admin#2027`
+- If the Cloudflair Tunnel dose not wotk by default with https:// then
+1. Set Service Type to HTTPS and URL to 127.0.0.1:8085 (or localhost:8085).
+2. Open Additional application settings -> TLS -> turn No TLS Verify ON (noTLSVerify: true).
+3. Save the hostname and test the tunnel you created
 
 > **Self-signed certificate note:** On first start, the container automatically generates a 10-year self-signed TLS certificate (persisted in the `ssl_certs` volume). Your browser will show a one-time certificate warning on a private/LAN IP; click **Advanced -> Proceed** to continue.
 >
